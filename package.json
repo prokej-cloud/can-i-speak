@@ -1,0 +1,17 @@
+{
+  "name": "can-i-speak",
+  "version": "1.0.0",
+  "description": "cAn I speak? - 스피치 자가진단 웹서비스",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
